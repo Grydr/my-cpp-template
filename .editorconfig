@@ -1,0 +1,30 @@
+root = true
+
+[*]
+indent_style = space
+trim_trailing_whitespace = true
+
+[*.md]
+indent_size = 2
+
+[*.lua]
+indent_size = 2
+
+[Makefile]
+indent_style = tab
+indent_size = 2
+
+[*.{js,ts}]
+indent_size = 2
+
+[*.{urdf,sdf,xacro}]
+indent_size = 2
+
+[*.{html,css,json,tsx,yaml,yml,toml,xml}]
+indent_size = 2
+
+[*.dart]
+indent_size = 2
+
+[*.typ]
+indent_size = 2
